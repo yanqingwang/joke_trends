@@ -1,112 +1,121 @@
 {
-  "generated_at": "2026-11-23T12:10:38.592399+00:00",
+  "generated_at": "2026-11-30T13:20:21.982627+00:00",
   "sources": {
     "github_stars": {
-      "stars": {}
+      "stars": {
+        "anthropics/claude-code": 157585,
+        "ollama/ollama": 188595,
+        "vllm-project/vllm": 97889,
+        "langchain-ai/langchain": 150182,
+        "crewAIInc/crewAI": 61379,
+        "microsoft/autogen": 61964,
+        "browser-use/browser-use": 122392,
+        "stanfordnlp/dspy": 39316
+      }
     },
     "predictions": {
       "quotes": {
-        "Will there be no new be CEO of NVIDIA by December 31, 2028?": 0.182,
-        "Will Jensen Huang rejoin NVIDIA by November 30, 2026?": 0.0185,
-        "Will Jensen Huang rejoin NVIDIA by December 31, 2026?": 0.1085,
-        "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?": 0.925,
-        "Will Shakhtar Donetsk win the 2026-27 UEFA Champions League Championship?": 0.0015,
-        "Israel x Iran ceasefire continues through November 22?": 0.9975,
-        "Counter-Strike: Phantom vs Betclic Apogee Esports (BO3) - NODWIN Clutch Series Playoffs": 0.0005,
-        "Will Nikki Haley win the 2028 Republican presidential nomination?": 0.0075,
-        "Will there be no change in Fed interest rates after the December 2026 meeting?": 0.0565,
-        "Will the U.S. invade Iran before 2027?": 0.055,
-        "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?": 0.0135,
-        "Spread: Bengals (-6.5)": 0.475,
-        "Will Gadi Eizenkot be the next Prime Minister of Israel?": 0.6115,
-        "Bengals vs. Commanders": 0.725,
-        "Ankara: Denis Klok vs Oliver Okonkwo": 0.0005,
-        "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?": 0.0055,
-        "Will Benjamin Netanyahu be the next Prime Minister of Israel?": 0.2745,
-        "Israel x Iran ceasefire continues through November 30?": 0.925,
-        "Ankara: Joshua Sheehy vs Melih Anavatan": 0.9995,
-        "Will Ethereum reach $2,600 in November?": 0.015,
-        "Thunder vs. Pacers": 0.635,
-        "Will \"Mo Bamba\" by Sheck Wes be on the radio in GTA VI at launch?": 0.9995,
-        "Will Ethereum reach $2,500 in November?": 0.0175,
-        "Will Rene Haas be the next CEO of NVIDIA?": 0.044,
-        "Trail Blazers vs. 76ers": 0.405,
-        "Will David Lisnard win the 2027 French presidential election?": 0.2165,
-        "Will Ethereum reach $2,400 in November?": 0.0265,
-        "Will Puma Shen win the next Taipei Mayor election?": 0.2975,
-        "Will AI solve the Riemann Hypothesis in 2026?": 0.705,
-        "Will Rams Başakşehir FK win on 2026-11-23?": 0.495,
-        "Will the US confirm that aliens exist before 2027?": 0.0155,
-        "Will Chiang Wan-an win the next Taipei Mayor election?": 0.705,
-        "Will Bitcoin dip to $45,000 by December 31, 2026?": 0.1315,
-        "Will the price of Bitcoin be above $58,000 on November 23?": 0.985,
-        "Counter-Strike: Phantom vs Betclic Apogee Esports - Map 2 Winner": 0.9995,
-        "Will the Iranian regime fall before 2027?": 0.0245,
-        "Israel x Iran ceasefire continues through December 31?": 0.695,
-        "Will Ethereum reach $2,300 in November?": 0.027,
-        "Will Bitcoin dip to $50,000 by December 31, 2026?": 0.2495,
-        "Israel x Iran ceasefire continues through December 15?": 0.79,
-        "Will Elon Musk post 65-89 tweets from November 21 to November 23, 2026?": 0.248,
-        "Will Bitcoin reach $75,000 in November?": 0.0405,
-        "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?": 0.0025,
-        "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?": 0.535,
-        "Will François Hollande win the 2027 French presidential election?": 0.0425,
-        "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?": 0.0085,
-        "Will Teddy Riner win the 2027 French presidential election?": 0.004,
-        "Counter-Strike: FaZe vs Wildcard (BO1) - PGL Major Singapore Stage 1": 0.685,
-        "Will the price of Ethereum be above $1,700 on November 23?": 0.79,
-        "Exact Score: Any Other Score?": 0.25
+        "Will Pedro Sánchez be the next Prime Minister of Spain?": 0.0025,
+        "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?": 0.9585,
+        "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2": 0.785,
+        "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?": 0.981,
+        "Counter-Strike: NIP vs Natus Vincere (BO3) - PGL Major Singapore Stage 2": 0.125,
+        "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?": 0.0155,
+        "Will Sturm Graz win the 2026-27 UEFA Europa League Championship?": 0.002,
+        "Soma Bay 2: Kacper Szymkowiak vs Christopher Papa": 0.9995,
+        "Soma Bay 2: Samir Hamza Reguig vs Egor Agafonov": 0.9995,
+        "Will there be no change in Fed interest rates after the December 2026 meeting?": 0.0225,
+        "Counter-Strike: 100 Thieves vs PVISION - Map 2 Winner": 0.675,
+        "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?": 0.0015,
+        "Will Gavin Newsom win the 2028 Democratic presidential nomination?": 0.1145,
+        "Panthers vs. Buccaneers": 0.365,
+        "Strait of Hormuz traffic returns to normal by November 30?": 0.0005,
+        "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?": 0.0015,
+        "Will AI solve the Riemann Hypothesis in 2026?": 0.595,
+        "Will Portland Trail Blazers win the 2027 NBA Finals?": 0.0425,
+        "Will Santiago Abascal be the next Prime Minister of Spain?": 0.001,
+        "Will Javokhir Sindarov win the 2026 World Chess Championship?": 0.875,
+        "Will David Lisnard win the 2027 French presidential election?": 0.2105,
+        "Counter-Strike: NIP vs Natus Vincere - Map 1 Winner": 0.0005,
+        "Will Ulf Kristersson be the next Prime Minister of Sweden?": 0.9995,
+        "Israel x Iran ceasefire continues through November 30?": 0.9925,
+        "Will Benjamin Netanyahu be the next Prime Minister of Israel?": 0.0785,
+        "M15 Islamabad: Artem Bogomolov vs Muhammad Talha Khan": 0.0005,
+        "Will Ro Khanna win the 2028 US Presidential Election?": 0.0115,
+        "Will the average Ornn B300 rental price in January 2027 be above $11.00?": 0.525,
+        "Will Anthropic announce bankruptcy by December 31, 2027?": 0.115,
+        "Will Dallas Cowboys win the 2026 NFC East?": 0.0325,
+        "Nuggets vs. Pistons": 0.465,
+        "Will Magdalena Andersson be the next Prime Minister of Sweden?": 0.0005,
+        "Will the average Ornn B200 rental price in December 2026 be above $9.00?": 0.695,
+        "Will Raphaël Glucksmann win the 2027 French presidential election?": 0.013,
+        "Will India win?": 0.0685,
+        "Will Isabel Díaz Ayuso be the next Prime Minister of Spain?": 0.0005,
+        "Will Bitcoin reach $62,500 in November?": 0.065,
+        "Will Sarah Knafo win the 2027 French presidential election?": 0.0015,
+        "Will the average Ornn B300 rental price in December 2026 be above $12.00?": 0.235,
+        "Will Bitcoin dip to $50,000 by December 31, 2026?": 0.2785,
+        "Will the average Ornn B300 rental price in January 2027 be above $12.50?": 0.245,
+        "Will Gadi Eizenkot be the next Prime Minister of Israel?": 0.901,
+        "Will François Hollande win the 2027 French presidential election?": 0.0695,
+        "Will FK Septemvri Sofia vs. PFC Levski Sofia end in a draw?": 0.9855,
+        "Map Handicap: NAVI (-1.5) vs NIP (+1.5)": 0.67,
+        "Will the average Ornn B300 rental price in January 2027 be above $11.50?": 0.405,
+        "Will Bitcoin dip to $45,000 by December 31, 2026?": 0.1175,
+        "Will the average Ornn H200 rental price in January 2027 be above $6.00?": 0.675,
+        "Will Avengers: Doomsday be the top grossing movie of 2026?": 0.117,
+        "Will Ebba Busch be the next Prime Minister of Sweden?": 0.0005
       }
     },
     "ai_models": {
       "downloads": {
-        "sentence-transformers/all-MiniLM-L6-v2": 164731740,
-        "argmaxinc/whisperkit-coreml": 98106994,
-        "cross-encoder/ms-marco-MiniLM-L6-v2": 54750400,
-        "autogluon/chronos-2": 45374973,
-        "BAAI/bge-small-en-v1.5": 42863227,
-        "BAAI/bge-m3": 34423104,
-        "openai-community/gpt2": 33436225,
-        "Comfy-Org/MiniMax-H3": 33056292
+        "sentence-transformers/all-MiniLM-L6-v2": 158921445,
+        "argmaxinc/whisperkit-coreml": 107696962,
+        "autogluon/chronos-2": 72600589,
+        "cross-encoder/ms-marco-MiniLM-L6-v2": 52441470,
+        "BAAI/bge-small-en-v1.5": 42139523,
+        "BAAI/bge-m3": 37143960,
+        "Comfy-Org/MiniMax-H3": 33366602,
+        "google-bert/bert-base-uncased": 32238418
       }
     },
     "crypto": {
-      "fng": 10,
-      "p_bitcoin": 61324,
-      "p_ethereum": 1722.0
+      "fng": 11,
+      "p_bitcoin": 59548,
+      "p_ethereum": 1656.99
     },
     "macro": {
-      "gold": 3620.25,
+      "gold": 3674.469971,
       "fx": {
-        "EUR/USD": 1.099,
-        "USD/CNY": 6.677707006369427,
-        "USD/JPY": 158.6442220200182
+        "EUR/USD": 1.0957,
+        "USD/CNY": 6.654376197864379,
+        "USD/JPY": 159.54184539563752
       }
     },
     "trade": {
       "fx": {
-        "USD/CNY": 6.677707006369427,
-        "USD/JPY": 158.6442220200182,
-        "USD/HKD": 7.8389444949954505,
-        "EUR/USD": 1.099
+        "USD/CNY": 6.654376197864379,
+        "USD/JPY": 159.54184539563752,
+        "USD/HKD": 7.8282376562927825,
+        "EUR/USD": 1.0957
       }
     },
     "hiring": {
-      "thread_jobs": 379,
+      "thread_jobs": 376,
       "fn_counts": {
         "machine learning": 14,
-        "ml": 33,
-        "research": 33,
-        "frontend": 19,
-        "backend": 54,
-        "infra": 65,
-        "design": 54,
-        "product": 134,
+        "ml": 32,
+        "research": 32,
+        "frontend": 18,
+        "backend": 52,
+        "infra": 64,
+        "design": 51,
+        "product": 132,
         "sales": 24,
         "legal": 7
       },
       "boards": {
-        "gh:anthropic": 634
+        "gh:anthropic": 627
       }
     }
   }
